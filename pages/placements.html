@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements | ASDC Kanpur</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/data.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <style>
+        .pt-32 { padding-top: 8rem; padding-bottom: 5rem; }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <img src="../03_brand_assets/logos/Asdc-logo-png-300x139.png" alt="ASDC Kanpur Logo" onerror="this.outerHTML='<h2 style=\'color: var(--color-primary);\'>ASDC Kanpur</h2>'">
+            </a>
+            <button class="menu-toggle">☰</button>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html">Courses</a>
+                <a href="placements.html" class="active">Placements</a>
+                <a href="activities.html">Activities</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; margin-top: -8px;">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32">
+        <section class="container">
+            <div class="text-center">
+                <h1 class="section-title">Wall of Fame</h1>
+                <p class="section-subtitle">We don't just train. We build careers. Explore our recent top placements across various domains.</p>
+                
+                <!-- Category Filters -->
+                <div class="category-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Web Dev">Web Development</button>
+                    <button class="filter-btn" data-filter="Digital Marketing">Digital Marketing</button>
+                    <button class="filter-btn" data-filter="Graphics">Graphics Design</button>
+                    <button class="filter-btn" data-filter="Tally">Tally</button>
+                    <button class="filter-btn" data-filter="Office Automation">Office Automation</button>
+                </div>
+            </div>
+
+            <!-- This grid will be populated automatically by data.js and main.js -->
+            <div id="placements-grid" class="grid grid-4" style="text-align: left; margin-top: 1rem;">
+                 <p class="text-center" style="grid-column: 1 / -1; padding: 2rem;">Loading student placements...</p>
+            </div>
+            
+            <div style="text-align: center; margin-top: 4rem;">
+                <p style="font-size: 1.1rem; color: var(--color-text-light); margin-bottom: 1rem;">Want to see your face on this wall next?</p>
+                <a href="contact.html" class="btn btn-primary">Join Us Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../03_brand_assets/logos/Asdc-logo-png-300x139.png" alt="ASDC Kanpur Logo" style="height: 48px; filter: brightness(0) invert(1); margin-bottom: 1rem;" onerror="this.outerHTML='<h2 style=\'color: white; margin-bottom: 1rem;\'>ASDC Kanpur</h2>'">
+                    <p>Building futures through practical, placement-focused skill development in Kanpur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Our Courses</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Digital Marketing</a></li>
+                        <li><a href="courses.html">Tally (GST)</a></li>
+                        <li><a href="courses.html">Graphics Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 GT Road, Acharya Nagar</li>
+                        <li>📞 +91 9336481520</li>
+                        <li>✉️ info@asdckanpur.com</li>
+                        <li>🕒 Mon-Sat: 10 AM - 8 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ASDC Kanpur. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

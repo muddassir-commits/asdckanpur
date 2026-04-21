@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ASDC Kanpur</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/main.js" defer></script>
+    <style>
+        .pt-32 { padding-top: 8rem; padding-bottom: 5rem; }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+        }
+        .contact-info {
+            background: white;
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-sm);
+        }
+        .info-block { margin-bottom: 24px; }
+        .info-block h4 { color: var(--color-primary); font-size: 1.1rem; margin-bottom: 4px; }
+        .info-block p { color: var(--color-text-light); }
+        
+        /* Subtle Gradient Background for Form Form */
+        .contact-form {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            padding: 40px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border-top: 4px solid var(--color-accent);
+        }
+        .form-group { margin-bottom: 16px; }
+        .form-control {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: var(--radius-md);
+            font-family: inherit;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        .form-control:focus {
+            border-color: var(--color-accent);
+            box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.2);
+        }
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="../index.html" class="logo">
+                <img src="../03_brand_assets/logos/Asdc-logo-png-300x139.png" alt="ASDC Kanpur Logo" onerror="this.outerHTML='<h2 style=\'color: var(--color-primary);\'>ASDC Kanpur</h2>'">
+            </a>
+            <button class="menu-toggle">☰</button>
+            <nav class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html">Courses</a>
+                <a href="placements.html">Placements</a>
+                <a href="activities.html">Activities</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="contact.html" class="btn btn-primary" style="padding: 8px 20px; margin-top: -8px;">Enroll Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 fade-in">
+        <section class="container">
+            <div class="text-center" style="margin-bottom: 4rem;">
+                <h1 class="section-title">Get in Touch</h1>
+                <p class="section-subtitle">Have questions about admissions or want to visit our campus? Reach out to us below.</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Left: Contact Info -->
+                <div class="contact-info fade-in">
+                    <h2 style="font-size: 2rem; margin-bottom: 2rem;">Contact Information</h2>
+                    
+                    <div class="info-block">
+                        <h4>📍 Address</h4>
+                        <p>ASDC Kanpur, GT Road<br>Acharya Nagar, Kanpur</p>
+                    </div>
+                    <div class="info-block">
+                        <h4>📞 Phone & WhatsApp</h4>
+                        <p>
+                            <a href="tel:+919336481520" style="color: var(--color-text); font-weight: 500;">+91 9336481520</a>
+                        </p>
+                        <div style="margin-top: 1rem; display: flex; gap: 16px;">
+                            <a href="https://wa.me/919336481520" target="_blank" class="btn btn-outline" style="border-color: #25D366; color: #25D366; padding: 10px 20px;">WhatsApp Us</a>
+                            <a href="tel:+919336481520" class="btn btn-primary" style="padding: 10px 20px;">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="info-block" style="margin-top: 2rem;">
+                        <h4>✉️ Email</h4>
+                        <p><a href="mailto:info@asdckanpur.com">info@asdckanpur.com</a></p>
+                    </div>
+                    <div class="info-block">
+                        <h4>🕒 Operating Hours</h4>
+                        <p>Mon-Sat: 10:00 AM - 8:00 PM<br>Sunday: Closed</p>
+                    </div>
+                    
+                    <!-- Google Map visual -->
+                    <div style="margin-top: 2rem; border-radius: var(--radius-md); overflow: hidden; height: 200px; background: #e2e8f0; display: flex; align-items: center; justify-content: center;">
+                        <iframe width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Acharya%20Nagar%2C%20Kanpur&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+                    </div>
+                </div>
+                
+                <!-- Right: Form -->
+                <div class="contact-form fade-in">
+                    <h2 style="font-size: 1.8rem; margin-bottom: 2rem;">Send us a Message</h2>
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully! Our team will contact you soon.');">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Phone Number" required pattern="[0-9]{10}">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required style="color: var(--color-text-light);">
+                                <option value="" disabled selected>Interested Course...</option>
+                                <option value="web">Web Development</option>
+                                <option value="marketing">Digital Marketing</option>
+                                <option value="graphics">Graphic Designing</option>
+                                <option value="tally">Tally (GST)</option>
+                                <option value="other">Other / Not Sure</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 16px;">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="../03_brand_assets/logos/Asdc-logo-png-300x139.png" alt="ASDC Kanpur Logo" style="height: 48px; filter: brightness(0) invert(1); margin-bottom: 1rem;" onerror="this.outerHTML='<h2 style=\'color: white; margin-bottom: 1rem;\'>ASDC Kanpur</h2>'">
+                    <p>Building futures through practical, placement-focused skill development in Kanpur.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Our Courses</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="courses.html">Web Development</a></li>
+                        <li><a href="courses.html">Digital Marketing</a></li>
+                        <li><a href="courses.html">Tally (GST)</a></li>
+                        <li><a href="courses.html">Graphics Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📍 GT Road, Acharya Nagar</li>
+                        <li>📞 +91 9336481520</li>
+                        <li>✉️ info@asdckanpur.com</li>
+                        <li>🕒 Mon-Sat: 10 AM - 8 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ASDC Kanpur. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
